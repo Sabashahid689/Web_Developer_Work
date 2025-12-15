@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV & Portfolio Builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>HelloI am a web developer and offering services to create portfolio websites, e-commerce store websites, and CV/resume websites.</h1>
+</header>
+
+<div class="container">
+  <!-- Form Section -->
+  <div class="form-section">
+    <h2>Enter Your Details</h2>
+
+    <label>Name</label>
+    <input type="text" id="name" placeholder="">
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="">
+
+    <label>Phone</label>
+    <input type="text" id="phone" placeholder="">
+
+    <label>Profile Summary</label>
+    <textarea id="summary" rows="3" placeholder=""></textarea>
+
+    <label>Skills</label>
+    <textarea id="skills" rows="3" placeholder=""></textarea>
+
+    <label>Experience</label>
+    <textarea id="experience" rows="4" placeholder=""></textarea>
+
+    <label>Education</label>
+    <textarea id="education" rows="3" placeholder=""></textarea>
+
+    <label>Portfolio Projects (comma separated)</label>
+    <textarea id="portfolio" rows="3" placeholder=""></textarea>
+
+    <button onclick="generateCV()">Generate CV & Portfolio</button>
+  </div>
+
+  <!-- Preview Section -->
+  <div class="preview-section">
+    <h2>Preview</h2>
+
+    <div class="cv">
+      <h1 id="cvName">Saba Malik</h1>
+      <p id="cvContact">Email  | Phone</p>
+
+      <div class="section">
+        <h3>Profile</h3>
+        <p id="cvSummary">aba Malik – Web Developer & Portfolio Creator
+
+I am Saba Malik, a passionate web developer specializing in creating portfolio websites, CV/resume builders, and e-commerce platforms. With a focus on clean, responsive, and user-friendly designs, I help individuals and businesses showcase their work, services, and products online.
+
+I offer:
+
+Portfolio & CV/Resume Websites – Modern, professional, and fully responsive designs.
+
+E-commerce Websites – Dynamic product pages, shopping carts, and payment integration.
+
+Custom Web Solutions – Tailored to client needs with HTML, CSS, JavaScript, and modern frameworks.
+
+My mission is to bring ideas to life online, making them visually appealing, functional, and easy to use.
+
+If you want, I can also make a shorter, punchy version suitable for your website banner or portfolio “About Me” section.</p>
+      </div>
+
+      <div class="section">
+        <h3>Skills</h3>
+        <p id="cvSkills">HTML
+
+CSS
+
+JavaScript
+
+TypeScript
+
+Next.js
+
+Tailwind CSS
+
+Python
+
+Responsive Design.</p>
+      </div>
+
+      <div class="section">
+        <h3>Experience</h3>
+        <p id="cvExperience">I'm a passionate Front-End Developer with a strong focus on building modern, responsive, and user-friendly web applications using Next.js, Tailwind CSS, and TypeScript. I specialize in crafting sleek, high-performance UIs that blend aesthetics with seamless functionality. From interactive portfolios to fully responsive e-commerce stores, my goal is to build interfaces that deliver exceptional user experiences. Currently, I'm enrolled in the Governor Sindh's Initiative for Artificial Intelligence (GIAIC), where I'm honing my skills through real-world, industry-level projects and staying ahead in the rapidly evolving tech landscape. With a strong eye for detail and a deep commitment to clean, maintainable code, I aim to contribute to impactful products and meaningful innovations. I'm always excited to collaborate, learn, and push the boundaries of what's possible on the web.</p>
+      </div>
+
+      <div class="section">
+        <h3>Education</h3>
+        <p id="cvEducation">Saba Malik – Web Developer & Portfolio Creator
+
+I am Saba Malik, a passionate web developer with 4 years of experience in creating portfolio websites, CV/resume builders, and e-commerce platforms. I specialize in clean, responsive, and user-friendly designs, helping individuals and businesses showcase their work, services, and products online.
+
+Education:
+
+Completed Intermediate
+
+I offer:
+
+Portfolio & CV/Resume Websites – Modern, professional, and fully responsive designs.
+
+E-commerce Websites – Dynamic product pages, shopping carts, and payment integration.
+
+Custom Web Solutions – Tailored to client needs using HTML, CSS, JavaScript, and modern frameworks.
+
+With my expertise, I aim to bring ideas to life online, making them visually appealing, functional, and easy to use.
+
+If you want, I can also rewrite this as a short, crisp version suitable for your portfolio website banner or CV “Summary” section that highlights your experience, skills, and education in 2–3 lines.</p>
+      </div>
+
+      <div class="section">
+        <h3>Portfolio</h3>
+        <ul id="https://saba-portfolio-seven.vercel.app/"></ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
